@@ -1,0 +1,24 @@
+{
+  "browser": {
+    "theaterName": "용산아이파크몰",
+    "scanDays": 32,
+    "pollSeconds": 180,
+    "requestDelayMs": 1500
+  },
+  "booking": {
+    "movieTitle": "듄-파트 3",
+    "theaterName": "용산아이파크몰",
+    "format": "IMAX",
+    "dates": [],
+    "startBefore": "18:00",
+    "quantity": 2,
+    "rows": [
+      "G",
+      "H",
+      "I"
+    ],
+    "seatMin": 19,
+    "seatMax": 26,
+    "maxTotalKrw": 60000
+  }
+}

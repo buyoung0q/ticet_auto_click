@@ -1,0 +1,23 @@
+{
+  "name": "ticet-auto-click",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local 29CM/CGV seat preparation",
+  "license": "GPL-3.0-or-later",
+  "engines": {
+    "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/buyoung0q/ticet_auto_click.git"
+  },
+  "scripts": {
+    "cgv": "node --env-file-if-exists=.env scripts/ticketcgv.mjs",
+    "test": "node --test testcgv/*.test.mjs test29cm/*.test.mjs",
+    "29cm": "node scripts/ticket29cm.mjs"
+  },
+  "dependencies": {
+    "playwright": "1.65.1"
+  }
+}

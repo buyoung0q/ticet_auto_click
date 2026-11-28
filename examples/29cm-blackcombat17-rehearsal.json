@@ -1,0 +1,17 @@
+{
+  "itemId": 4347803,
+  "turnSequence": 12626,
+  "selection": {
+    "quantity": 2,
+    "gradeCodes": ["005"],
+    "zoneIds": [530, 531],
+    "arrangement": "same-row-consecutive",
+    "preferredRows": []
+  },
+  "maxTotalKrw": 400000,
+  "runtimeOptions": {
+    "maxZones": 3,
+    "holdAttempts": 3,
+    "openWaitMs": 60000
+  }
+}

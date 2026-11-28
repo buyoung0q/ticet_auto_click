@@ -1,0 +1,11 @@
+{
+  "itemId": 4244274,
+  "turnSequence": 12467,
+  "selection": {
+    "quantity": 2,
+    "gradeCodes": ["001"],
+    "arrangement": "same-row-consecutive",
+    "preferredRows": []
+  },
+  "maxTotalKrw": 154000
+}
